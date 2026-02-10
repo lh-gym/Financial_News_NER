@@ -1,0 +1,16 @@
+{
+  "rows_in_extractions": 26,
+  "nodes": 27,
+  "edges": 33,
+  "nodes_by_type": {
+    "COMPANY": 18,
+    "EVENT": 2,
+    "TICKER": 4,
+    "VALUE": 3
+  },
+  "edges_by_relation": {
+    "HAS_EVENT": 2,
+    "HAS_VALUE": 5,
+    "MENTIONS_COMPANY": 26
+  }
+}

@@ -1,0 +1,34 @@
+src_id,relation,dst_id,date,ticker,headline
+TICKER:AAPL,HAS_EVENT,EVENT:Bullish on,2026-02-01,AAPL,Morgan Stanley and JPMorgan Bullish on Apple Inc . ( AAPL ) on Strong iPhone 17 Demand
+TICKER:AAPL,HAS_VALUE,VALUE:17,2026-02-01,AAPL,Morgan Stanley and JPMorgan Bullish on Apple Inc . ( AAPL ) on Strong iPhone 17 Demand
+TICKER:AAPL,MENTIONS_COMPANY,COMPANY:Morgan,2026-02-01,AAPL,Morgan Stanley and JPMorgan Bullish on Apple Inc . ( AAPL ) on Strong iPhone 17 Demand
+TICKER:AAPL,MENTIONS_COMPANY,COMPANY:Apple,2026-02-01,AAPL,Morgan Stanley and JPMorgan Bullish on Apple Inc . ( AAPL ) on Strong iPhone 17 Demand
+TICKER:NASDAQ,MENTIONS_COMPANY,COMPANY:Boyd,2026-02-01,NASDAQ,Sen . Katie Boyd Britt Sells Apple Inc . ( NASDAQ : AAPL ) Stock
+TICKER:NASDAQ,MENTIONS_COMPANY,COMPANY:Apple,2026-02-01,NASDAQ,Sen . Katie Boyd Britt Sells Apple Inc . ( NASDAQ : AAPL ) Stock
+TICKER:AAPL,MENTIONS_COMPANY,COMPANY:Bull,2026-02-02,AAPL,Direxion Daily AAPL Bull 2X Shares ( NASDAQ : AAPU ) Short Interest Update
+TICKER:AAPL,MENTIONS_COMPANY,COMPANY:Shares,2026-02-02,AAPL,Direxion Daily AAPL Bull 2X Shares ( NASDAQ : AAPU ) Short Interest Update
+TICKER:AI,MENTIONS_COMPANY,COMPANY:Prediction,2026-02-02,AI,Prediction : Apple Dominant Competitive Position Wont Fade in the Artificial Intelligence ( AI ) Age
+TICKER:AI,MENTIONS_COMPANY,COMPANY:Apple,2026-02-02,AI,Prediction : Apple Dominant Competitive Position Wont Fade in the Artificial Intelligence ( AI ) Age
+TICKER:AI,MENTIONS_COMPANY,COMPANY:Position,2026-02-02,AI,Prediction : Apple Dominant Competitive Position Wont Fade in the Artificial Intelligence ( AI ) Age
+TICKER:AI,MENTIONS_COMPANY,COMPANY:Wont,2026-02-02,AI,Prediction : Apple Dominant Competitive Position Wont Fade in the Artificial Intelligence ( AI ) Age
+TICKER:AI,MENTIONS_COMPANY,COMPANY:Fade,2026-02-02,AI,Prediction : Apple Dominant Competitive Position Wont Fade in the Artificial Intelligence ( AI ) Age
+TICKER:AI,MENTIONS_COMPANY,COMPANY:Intelligence,2026-02-02,AI,Prediction : Apple Dominant Competitive Position Wont Fade in the Artificial Intelligence ( AI ) Age
+TICKER:NASDAQ,HAS_VALUE,VALUE:-,2026-02-02,NASDAQ,What Driving The Jump In Apple Stock ? - Apple ( NASDAQ : AAPL )
+TICKER:NASDAQ,MENTIONS_COMPANY,COMPANY:What,2026-02-02,NASDAQ,What Driving The Jump In Apple Stock ? - Apple ( NASDAQ : AAPL )
+TICKER:NASDAQ,MENTIONS_COMPANY,COMPANY:Jump,2026-02-02,NASDAQ,What Driving The Jump In Apple Stock ? - Apple ( NASDAQ : AAPL )
+TICKER:NASDAQ,MENTIONS_COMPANY,COMPANY:Apple,2026-02-02,NASDAQ,What Driving The Jump In Apple Stock ? - Apple ( NASDAQ : AAPL )
+TICKER:NASDAQ,MENTIONS_COMPANY,COMPANY:Apple,2026-02-02,NASDAQ,What Driving The Jump In Apple Stock ? - Apple ( NASDAQ : AAPL )
+TICKER:AAPL,MENTIONS_COMPANY,COMPANY:Apple,2026-02-03,AAPL,Why JPMorgan Says Apple ( AAPL ) Results Should Calm Investor Nerves
+TICKER:AAPL,MENTIONS_COMPANY,COMPANY:Calm,2026-02-03,AAPL,Why JPMorgan Says Apple ( AAPL ) Results Should Calm Investor Nerves
+TICKER:I,MENTIONS_COMPANY,COMPANY:Apple,2026-02-03,I,Jim Cramer Says  I Think Apple Quarter Was Fantastic and Its Future Remains Bright
+TICKER:NASDAQ,HAS_EVENT,EVENT:Searched,2026-02-03,NASDAQ,"EXCLUSIVE | Top 12 Most - Searched Tickers On Benzinga Pro In January : Where Do Tesla , Nvidia , Apple Stocks Rank ? - Apple ( NASDAQ : AAPL ), Applied Digital ( NASDAQ : APLD )"
+TICKER:NASDAQ,HAS_VALUE,VALUE:12,2026-02-03,NASDAQ,"EXCLUSIVE | Top 12 Most - Searched Tickers On Benzinga Pro In January : Where Do Tesla , Nvidia , Apple Stocks Rank ? - Apple ( NASDAQ : AAPL ), Applied Digital ( NASDAQ : APLD )"
+TICKER:NASDAQ,HAS_VALUE,VALUE:-,2026-02-03,NASDAQ,"EXCLUSIVE | Top 12 Most - Searched Tickers On Benzinga Pro In January : Where Do Tesla , Nvidia , Apple Stocks Rank ? - Apple ( NASDAQ : AAPL ), Applied Digital ( NASDAQ : APLD )"
+TICKER:NASDAQ,HAS_VALUE,VALUE:-,2026-02-03,NASDAQ,"EXCLUSIVE | Top 12 Most - Searched Tickers On Benzinga Pro In January : Where Do Tesla , Nvidia , Apple Stocks Rank ? - Apple ( NASDAQ : AAPL ), Applied Digital ( NASDAQ : APLD )"
+TICKER:NASDAQ,MENTIONS_COMPANY,COMPANY:Most,2026-02-03,NASDAQ,"EXCLUSIVE | Top 12 Most - Searched Tickers On Benzinga Pro In January : Where Do Tesla , Nvidia , Apple Stocks Rank ? - Apple ( NASDAQ : AAPL ), Applied Digital ( NASDAQ : APLD )"
+TICKER:NASDAQ,MENTIONS_COMPANY,COMPANY:Tesla,2026-02-03,NASDAQ,"EXCLUSIVE | Top 12 Most - Searched Tickers On Benzinga Pro In January : Where Do Tesla , Nvidia , Apple Stocks Rank ? - Apple ( NASDAQ : AAPL ), Applied Digital ( NASDAQ : APLD )"
+TICKER:NASDAQ,MENTIONS_COMPANY,COMPANY:Nvidia,2026-02-03,NASDAQ,"EXCLUSIVE | Top 12 Most - Searched Tickers On Benzinga Pro In January : Where Do Tesla , Nvidia , Apple Stocks Rank ? - Apple ( NASDAQ : AAPL ), Applied Digital ( NASDAQ : APLD )"
+TICKER:NASDAQ,MENTIONS_COMPANY,COMPANY:Apple,2026-02-03,NASDAQ,"EXCLUSIVE | Top 12 Most - Searched Tickers On Benzinga Pro In January : Where Do Tesla , Nvidia , Apple Stocks Rank ? - Apple ( NASDAQ : AAPL ), Applied Digital ( NASDAQ : APLD )"
+TICKER:NASDAQ,MENTIONS_COMPANY,COMPANY:Rank,2026-02-03,NASDAQ,"EXCLUSIVE | Top 12 Most - Searched Tickers On Benzinga Pro In January : Where Do Tesla , Nvidia , Apple Stocks Rank ? - Apple ( NASDAQ : AAPL ), Applied Digital ( NASDAQ : APLD )"
+TICKER:NASDAQ,MENTIONS_COMPANY,COMPANY:Apple,2026-02-03,NASDAQ,"EXCLUSIVE | Top 12 Most - Searched Tickers On Benzinga Pro In January : Where Do Tesla , Nvidia , Apple Stocks Rank ? - Apple ( NASDAQ : AAPL ), Applied Digital ( NASDAQ : APLD )"
+TICKER:NASDAQ,MENTIONS_COMPANY,COMPANY:Digital,2026-02-03,NASDAQ,"EXCLUSIVE | Top 12 Most - Searched Tickers On Benzinga Pro In January : Where Do Tesla , Nvidia , Apple Stocks Rank ? - Apple ( NASDAQ : AAPL ), Applied Digital ( NASDAQ : APLD )"

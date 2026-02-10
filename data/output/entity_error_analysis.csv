@@ -1,0 +1,9 @@
+split,error_type,label,start,end,span_text,text
+test,FP,COMPANY,0,6,Morgan,Morgan Stanley reiterated Citigroup (C) and set a $180 price target for Q1 2025.
+test,FP,COMPANY,0,6,Morgan,Morgan Stanley upgraded Visa (V) and set a $220 price target for FY2026.
+test,FP,COMPANY,0,6,Morgan,Morgan Stanley reiterated Visa (V) and set a $95 price target for Q2 2025.
+test,FP,COMPANY,0,6,Morgan,Morgan Stanley downgraded NVIDIA (NVDA) and set a $310 price target for Q3 2025.
+test,FP,COMPANY,0,6,Morgan,Morgan Stanley reiterated Alphabet (GOOGL) and set a $180 price target for Q2 2025.
+test,FP,COMPANY,0,6,Morgan,Morgan Stanley downgraded Visa (V) and set a $220 price target for FY2026.
+test,FP,COMPANY,0,6,Morgan,Morgan Stanley reiterated NVIDIA (NVDA) and set a $310 price target for Q2 2025.
+test,FP,COMPANY,0,6,Morgan,Morgan Stanley downgraded Mastercard (MA) and set a $220 price target for FY2025.

@@ -1,0 +1,2 @@
+"""Financial NER demo package."""
+

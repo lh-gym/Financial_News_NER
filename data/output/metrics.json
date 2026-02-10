@@ -1,0 +1,283 @@
+{
+  "dataset_size": {
+    "train": 630,
+    "dev": 135,
+    "test": 135
+  },
+  "token_dev": {
+    "B-COMPANY": {
+      "precision": 0.9642857142857143,
+      "recall": 1.0,
+      "f1-score": 0.9818181818181818,
+      "support": 135.0
+    },
+    "B-EVENT": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 135.0
+    },
+    "B-METRIC": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 135.0
+    },
+    "B-PERIOD": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 135.0
+    },
+    "B-TICKER": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 135.0
+    },
+    "B-VALUE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 135.0
+    },
+    "I-COMPANY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 44.0
+    },
+    "I-EVENT": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 28.0
+    },
+    "I-METRIC": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 128.0
+    },
+    "I-PERIOD": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 82.0
+    },
+    "I-VALUE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 51.0
+    },
+    "O": {
+      "precision": 1.0,
+      "recall": 0.9952963311382879,
+      "f1-score": 0.9976426214049976,
+      "support": 1063.0
+    },
+    "accuracy": 0.9977334542157752,
+    "macro avg": {
+      "precision": 0.9970238095238096,
+      "recall": 0.9996080275948573,
+      "f1-score": 0.9982884002685983,
+      "support": 2206.0
+    },
+    "weighted avg": {
+      "precision": 0.9978144022794976,
+      "recall": 0.9977334542157752,
+      "f1-score": 0.9977513876241918,
+      "support": 2206.0
+    }
+  },
+  "token_test": {
+    "B-COMPANY": {
+      "precision": 0.9440559440559441,
+      "recall": 1.0,
+      "f1-score": 0.9712230215827338,
+      "support": 135.0
+    },
+    "B-EVENT": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 135.0
+    },
+    "B-METRIC": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 135.0
+    },
+    "B-PERIOD": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 135.0
+    },
+    "B-TICKER": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 135.0
+    },
+    "B-VALUE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 135.0
+    },
+    "I-COMPANY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 49.0
+    },
+    "I-EVENT": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 24.0
+    },
+    "I-METRIC": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 138.0
+    },
+    "I-PERIOD": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 75.0
+    },
+    "I-VALUE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 55.0
+    },
+    "O": {
+      "precision": 1.0,
+      "recall": 0.9925093632958801,
+      "f1-score": 0.9962406015037594,
+      "support": 1068.0
+    },
+    "accuracy": 0.9963947724200091,
+    "macro avg": {
+      "precision": 0.9953379953379953,
+      "recall": 0.9993757802746567,
+      "f1-score": 0.9972886352572078,
+      "support": 2219.0
+    },
+    "weighted avg": {
+      "precision": 0.9965964634734351,
+      "recall": 0.9963947724200091,
+      "f1-score": 0.996439869454567,
+      "support": 2219.0
+    }
+  },
+  "entity_dev": {
+    "micro": {
+      "precision": 0.9939,
+      "recall": 1.0,
+      "f1": 0.9969,
+      "tp": 810,
+      "fp": 5,
+      "fn": 0
+    },
+    "by_label": {
+      "COMPANY": {
+        "precision": 0.9643,
+        "recall": 1.0,
+        "f1": 0.9818,
+        "support": 135
+      },
+      "EVENT": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 135
+      },
+      "METRIC": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 135
+      },
+      "PERIOD": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 135
+      },
+      "TICKER": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 135
+      },
+      "VALUE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 135
+      }
+    }
+  },
+  "entity_test": {
+    "micro": {
+      "precision": 0.9902,
+      "recall": 1.0,
+      "f1": 0.9951,
+      "tp": 810,
+      "fp": 8,
+      "fn": 0
+    },
+    "by_label": {
+      "COMPANY": {
+        "precision": 0.9441,
+        "recall": 1.0,
+        "f1": 0.9712,
+        "support": 135
+      },
+      "EVENT": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 135
+      },
+      "METRIC": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 135
+      },
+      "PERIOD": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 135
+      },
+      "TICKER": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 135
+      },
+      "VALUE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 135
+      }
+    }
+  },
+  "run_profile": {
+    "dataset_source": "synthetic",
+    "news_source": "gdelt",
+    "news_rows": 26,
+    "openfigi_mappings": 0
+  }
+}

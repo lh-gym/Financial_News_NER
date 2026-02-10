@@ -1,0 +1,9 @@
+date,ticker,signal_score,signal_sum,headline_count,event_count,event_pos_count,event_neg_count,event_neu_count
+2026-02-01,AAPL,0.0,0,1,1,0,0,1
+2026-02-01,NASDAQ,0.0,0,1,0,0,0,0
+2026-02-02,AAPL,0.0,0,1,0,0,0,0
+2026-02-02,AI,0.0,0,1,0,0,0,0
+2026-02-02,NASDAQ,0.0,0,1,0,0,0,0
+2026-02-03,AAPL,0.0,0,1,0,0,0,0
+2026-02-03,I,0.0,0,1,0,0,0,0
+2026-02-03,NASDAQ,0.0,0,1,1,0,0,1

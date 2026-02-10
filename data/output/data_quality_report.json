@@ -1,0 +1,31 @@
+{
+  "news": {
+    "ok": true,
+    "rows": 26,
+    "issues": []
+  },
+  "returns": {
+    "ok": true,
+    "rows": 124,
+    "unique_tickers": 15,
+    "issues": []
+  },
+  "processed": {
+    "train.jsonl": {
+      "ok": true,
+      "rows_checked": 630,
+      "issues": []
+    },
+    "dev.jsonl": {
+      "ok": true,
+      "rows_checked": 135,
+      "issues": []
+    },
+    "test.jsonl": {
+      "ok": true,
+      "rows_checked": 135,
+      "issues": []
+    }
+  },
+  "ok": true
+}
